@@ -1,51 +1,39 @@
 
 from .commands.registry import execute_command
 from .commands.validator import validate_command
-
-
-TEXT_COMMANDS = {
-    "калькуляторды аш": "open_calculator",
-    "браузерді аш": "open_browser",
-    "блокнотты аш": "open_notepad",
-    "дыбысты көтер": "volume_up",
-    "дыбысты азайт": "volume_down",
-    "уақытты көрсет": "show_time",
-}
+from .nlu.intent_recognizer import recognize_intent
 
 
 def main():
     print("=" * 40)
-    print("Qazaq Voice v0.1")
+    print("Qazaq Voice v0.2")
     print("Шығу үшін 'exit' енгізіңіз.")
     print("=" * 40)
 
     while True:
-        raw_command = input("\nКоманданы енгізіңіз: ").strip()
-        command = raw_command.lower()
 
-        if command == "exit":
+        raw_command = input(
+            "\nКоманданы енгізіңіз: "
+        ).strip()
+
+        if raw_command.casefold() == "exit":
             print("Сау болыңыз!")
             break
 
-        params = {}
+        intent, params = recognize_intent(raw_command)
 
-        if command.startswith("google-дан ") and command.endswith(" ізде"):
-            intent = "web_search"
-
-            query = raw_command[len("google-дан "):-len(" ізде")]
-            params = {"query": query.strip()}
-
-        else:
-            intent = TEXT_COMMANDS.get(command, "UNKNOWN")
+        print(f"Intent: {intent}")
+        print(f"Parameters: {params}")
 
         if not validate_command(intent, params):
-            print("Белгісіз немесе рұқсат етілмеген команда.")
+            print(
+                "Белгісіз немесе рұқсат етілмеген команда."
+            )
             continue
 
         try:
             result = execute_command(intent, **params)
 
-            print(f"Intent: {intent}")
             print(f"Result: {result}")
 
         except Exception as error:
