@@ -23,3 +23,5 @@ models/
 # allow small demo audio only after explicit license/consent review
 
 .venv/
+# Local audio recordings
+local_audio/
