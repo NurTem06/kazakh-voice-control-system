@@ -22,9 +22,13 @@ COMMAND_REGISTRY = {
 
 
 def execute_command(intent, **params):
-    handler = COMMAND_REGISTRY.get(intent)
+    from .validator import validate_command
 
-    if handler is None:
-        raise ValueError(f"Unsupported intent: {intent}")
+    if not validate_command(intent, params):
+        raise ValueError(
+            f"Invalid or unsupported command: {intent}"
+        )
+
+    handler = COMMAND_REGISTRY[intent]
 
     return handler(**params)
