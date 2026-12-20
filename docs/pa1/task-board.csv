@@ -1,0 +1,10 @@
+﻿ID,Task,Documented/proposed owner,Status,Due week,Acceptance evidence
+PA1-01,Review charter and seven-intent scope,Nurislam / team,Draft; approval pending,W2,Approved scope
+PA1-02,Survey summary and genuine follow-up discussions,Alan (KVC-2); confirm current owner,Four discussions documented; approval pending,W2,"Anonymized four-record summary, theme counts and FR links"
+PA1-03,Review literature/system comparisons,Alan (KVC-3/4),Draft prepared,W2,Reviewed docs
+PA1-04,"Review tech choices, README, commit and tag",Nurislam (KVC-5/10),Docs revised; Git pending,W2,"URL, SHA, tag"
+CP-05,Integrate ASR into separate audio foundation; compare models,Team / confirm owner,Audio code present; ASR pending,W4,"Model configs, WER/accuracy/latency"
+CP-06,"Harden existing mapping, validation and Windows actions",Nurislam (backend),Text CLI/handlers present; Windows testing pending,W6,Tests and registry
+CP-07,Implement real desktop UI,Nurassyl (KVC-8); confirm current owner,HTML simulation present,W8,Integrated demo
+CP-08,"Held-out evaluation, security, usability and compatibility",Nurassyl (KVC-9); confirm current owner,23 unit tests and 46 rule checks passed in Linux; product tests planned,W10,Results and defects
+CP-09,Release documentation and defense,Team,Planned,W10,Reproducible release

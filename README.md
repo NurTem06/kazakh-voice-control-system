@@ -6,7 +6,7 @@
 **Program:** Software Engineering  
 **Group:** SE-2413  
 **Target Platform:** Windows 11  
-**Project Stage:** First Checkpoint — Research, Design and UX Prototyping
+**Project Stage:** Capstone PA1 — research, design, backend foundation and UX prototype (ASR integration pending)
 
 ## Overview
 
@@ -76,8 +76,8 @@ Editable Mermaid diagram sources are available in the [`diagrams/`](diagrams/) d
 | Neural speech recognition | Whisper, XLS-R and other candidates | Under evaluation |
 | Main development language | Python | Proposed |
 | Desktop interface | PySide6 | Proposed |
-| Intent recognition | Rule-based MVP, with possible ML extensions | Proposed |
-| Windows integration | Allowlisted Windows APIs and approved application launching | Planned |
+| Intent recognition | Rule-based MVP, with possible ML extensions | Implemented for typed commands |
+| Windows integration | Allowlisted Windows APIs and approved application launching | Handler code present; Windows verification pending |
 | UX prototype | HTML, CSS, JavaScript | Interactive demonstration available |
 | Architecture diagrams | Mermaid | Prepared |
 | Version control | Git and GitHub | Project repository |
@@ -99,9 +99,45 @@ The first checkpoint includes:
 - Project management and risk analysis.
 - Supervisor consultation summary.
 
-**Important:** The current browser-based prototype simulates speech interaction and Windows command results. It does not perform real microphone recording, neural ASR inference, or Windows command execution.
+**Current backend:** the supplied main-branch snapshot (`64a5d3d`) contains a text-command CLI, deterministic NLU, seven registered Windows handlers and parameter validation. It also contains separate microphone recording, preprocessing and debug WAV modules. The HTML prototype still simulates interaction; local neural ASR and real desktop GUI integration remain pending.
 
-These functions are planned for subsequent development stages.
+## Backend setup and component tests (Windows PowerShell)
+
+From the project root, use Python 3.11 and the repository dependency file:
+
+```powershell
+py -3.11 -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install -r backend/requirements.txt
+python -m unittest discover -s tests -v
+```
+
+To run the actual typed-command CLI on Windows:
+
+```powershell
+python -m backend.app.main
+```
+
+Use `Уақытты көрсет`, `Калькуляторды аш`, or `Google-дан Астана ізде`; enter `exit` to quit. It can execute approved Windows operations; review input before triggering.
+
+To test the separate microphone demo (records five seconds and writes a local debug WAV):
+
+```powershell
+python -m backend.app.audio.demo
+```
+
+The debug file `local_audio/test_recording.wav` is ignored by Git; remove it after testing. It is not a production privacy implementation.
+
+On 19 Dec 2026, the supplied archive passed **23/23** existing unit tests and **46/46** parser rule checks in a Linux verification environment (Python 3.12.16, NumPy 2.3.5). This does not verify the pinned Windows environment, microphone hardware, Windows execution, ASR accuracy or integrated latency. Run the documented commands locally before claiming Windows support. See [snapshot verification](docs/pa1/snapshot-verification.md).
+
+## Capstone PA1
+
+- [Project proposal](docs/pa1/proposal.md), [charter and repository evidence](docs/pa1/charter-and-repository.md)
+- [User evidence](docs/pa1/user-evidence.md) and [four response summaries](docs/pa1/user-response-summary.md), [literature review](docs/pa1/literature-review.md), [references](docs/pa1/references.md)
+- [System comparison](docs/pa1/system-comparison.md), [technology comparison](docs/pa1/technology-comparison.md), [scope and evaluation](docs/pa1/scope-and-evaluation.md)
+- [PA1 task board draft](docs/pa1/task-board.csv), [AI use statement and interview guide](docs/pa1/ai-use-and-interview-guide.md), [AI log](docs/pa1/ai-log.md)
+
+PA1 includes the October survey summary and four additional user-response records. Four discussions summarized; verify consent and retain notes privately. Final owner confirmation and the `pa1` Git tag pointing to the reviewed submission commit remain pending. Existing checkpoint docs remain intact.
 
 ## UX Prototype
 
@@ -183,17 +219,17 @@ The checkpoint is organized into eleven tracked tasks, KVC-1 through KVC-11.
 ## Next Development Steps
 
 1. Evaluate and select a Kazakh-compatible neural ASR model.
-2. Build the Windows desktop application.
-3. Implement microphone recording and preprocessing.
-4. Integrate speech recognition with intent classification.
-5. Implement and test an allowlisted Windows command executor.
+2. Integrate the existing separate microphone and preprocessing modules with the ASR and existing text-command pipeline.
+3. Implement the real Windows desktop UI using the UX mockup as a design reference.
+4. Verify existing allowlisted handlers and validation on Windows; add executor tests.
+5. Prevent production raw audio retention and handle failures safely.
 6. Perform end-to-end recognition and command execution tests.
 7. Measure WER, CER, intent accuracy, task success, and latency.
 8. Improve usability, security, and accessibility based on evaluation results.
 
 ## Academic Status
 
-This repository contains research, design documentation, a UX demonstration, and planning materials for the first diploma checkpoint.
+This repository contains research, design documentation, a UX demonstration, and a first backend foundation. It is not an integrated or experimentally validated voice assistant.
 
 It should not be interpreted as a completed or experimentally validated intelligent voice assistant.
 
