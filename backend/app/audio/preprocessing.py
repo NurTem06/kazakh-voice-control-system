@@ -1,5 +1,7 @@
 
 import numpy as np
+from math import gcd
+from scipy.signal import resample_poly
 
 
 def preprocess_audio(audio: np.ndarray) -> np.ndarray:
@@ -37,3 +39,26 @@ def is_silent(
 ) -> bool:
 
     return calculate_rms(audio) < threshold
+
+def resample_audio(
+    audio: np.ndarray,
+    original_rate: int,
+    target_rate: int = 16000
+) -> np.ndarray:
+
+    if original_rate <= 0 or target_rate <= 0:
+        raise ValueError("Invalid sample rate.")
+
+    audio = preprocess_audio(audio)
+
+    if original_rate == target_rate:
+        return audio
+
+    divisor = gcd(original_rate, target_rate)
+
+    up = target_rate // divisor
+    down = original_rate // divisor
+
+    result = resample_poly(audio, up, down)
+
+    return preprocess_audio(result)

@@ -1,0 +1,22 @@
+digraph Components {
+ graph [rankdir=TB,bgcolor="white",pad=.12,nodesep=.3,ranksep=.32,fontname="Arial"];
+ node [shape=box,style="rounded,filled",color="#42677F",fillcolor="#F0F5F9",fontname="Arial",fontsize=16,margin=".15,.09"];
+ edge [color="#496A80",fontname="Arial",fontsize=13,arrowsize=.65];
+ ui [label="Desktop UI (PySide6)\ncoordinator / status",fillcolor="#D6EBF5"];
+ cap [label="Capture / preprocess\n16 kHz mono"];
+ asr [label="Local ASR\nWhisper or Vosk",fillcolor="#D6EBF5"];
+ nlu [label="Normalize + match\nintent / query"];
+ gate [label="Validate allowlist\nand parameters",fillcolor="#E2F0DF"];
+ reg [label="Registry / Windows\naction handlers"];
+ status [label="Kazakh feedback\n& retry"];
+ {rank=same; cap;asr;nlu}
+ {rank=same; gate;reg;status}
+ ui -> cap [label="voice"];
+ ui -> nlu [label="typed"];
+ cap -> asr [label="samples"];
+ asr -> nlu [label="text"];
+ nlu -> gate [label="request"];
+ gate -> reg [label="approved"];
+ gate -> status [label="rejected",color="#A45043"];
+ reg -> status [label="outcome"];
+}

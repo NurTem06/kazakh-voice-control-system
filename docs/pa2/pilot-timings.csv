@@ -1,0 +1,33 @@
+run,attempt,latency_seconds,observed_status,observed_intent
+ASR,1,1.531,transcribed,
+ASR,2,1.581,transcribed,
+ASR,3,1.398,transcribed,
+ASR,4,1.419,transcribed,
+ASR,5,1.5,transcribed,
+ASR,6,1.415,transcribed,
+ASR,7,1.357,transcribed,
+ASR,8,6.169,transcribed,
+ASR,9,1.456,transcribed,
+ASR,10,1.4,transcribed,
+ASR,11,1.382,transcribed,
+ASR,12,1.397,transcribed,
+ASR,13,1.399,transcribed,
+ASR,14,1.399,transcribed,
+ASR,15,1.42,transcribed,
+ASR,16,1.439,transcribed,
+ASR,17,1.407,transcribed,
+ASR,18,1.476,transcribed,
+ASR,19,1.735,transcribed,
+ASR,20,1.606,transcribed,
+ASR,21,1.489,transcribed,
+ASR,22,1.434,transcribed,
+ASR,23,1.442,transcribed,
+ASR,24,1.414,transcribed,
+ASR,25,1.331,transcribed,
+ASR,26,1.33,transcribed,
+Integrated dry-run,1,1.538,rejected,UNKNOWN
+Integrated dry-run,2,1.424,rejected,UNKNOWN
+Integrated dry-run,3,1.461,approved,open_calculator
+Integrated dry-run,4,1.383,rejected,UNKNOWN
+Integrated dry-run,5,1.445,rejected,UNKNOWN
+Integrated dry-run,6,1.398,rejected,UNKNOWN

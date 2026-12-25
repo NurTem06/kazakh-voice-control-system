@@ -1,0 +1,11 @@
+﻿Week,Estimated hours,Work,Proposed owner,Dependency,Exit evidence
+1,15,"Problem, scope, stakeholders; sources",Nur / Alan,—,PA1 draft
+2,15,"PA1 research, comparison, prior evidence",All,W1,PA1 report/tag
+3,15,"Freeze requirements, test targets, diagrams",Nur / Nass,W2,SRS + diagrams
+4,15,"PA2 ADRs, PoC and preliminary ASR pilot",Nur / Alan,W3,PA2 package + tag*
+5,18,Model comparison and frozen dataset protocol,Nur / Alan,W4,"ASR pilot, baseline"
+6,17,Intent validation; Windows and privacy adapters,Nur,W5,"7 handlers, negative tests"
+7,15,"PySide6 UI, capture, typed fallback",Nass / Nur,W6,Desktop alpha
+8,15,"End-to-end integration, faults, smoke tests",Nur / Nass,W7,Integrated MVP
+9,13,"Held-out benchmark, Windows/user evaluation",Alan / Nass,W8,Measured test report
+10,12,"Regression fixes, delivery and defense",All,W9,Release + demo

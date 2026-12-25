@@ -1,0 +1,9 @@
+﻿Rank,Priority,Work item,Requirements,Proposed owner,Week,Evidence/status
+B01,Must,ASR pilot & frozen benchmark,FR-01/02; NFR-01/06,Nur,4–5,Live pilot complete; accuracy open
+B02,Must,Validation & NLU integration,FR-10/11/13; NFR-02,Nur,5–6,"Live dry run: 1 approved, 5 rejected"
+B03,Must,Core Windows action tests,FR-03–07; NFR-05,Nur,6,Handlers exist; tests pending
+B04,Must,"GUI, fallback, fault handling",FR-01/12/14; NFR-03,Nass,7–8,Simulated UX; pending
+B05,Should,Time & web search,FR-08/09,Nur,6,Handlers exist; tests pending
+B06,Must,Held-out & privacy evaluation,NFR-01/02/03/05/06,Alan,9,Planned
+B07,Should,Usability & extensibility,NFR-04/07,Nass,9,Planned
+B08,Must,"Regression, documentation, release",All mandatory IDs,Nur,10,Planned

@@ -1,0 +1,22 @@
+digraph UseCases {
+ graph [rankdir=LR,bgcolor="white",pad=.13,nodesep=.22,ranksep=.65,fontname="Arial"];
+ node [fontname="Arial",fontsize=14, color="#42677F"];
+ edge [arrowhead=none,color="#496A80",fontname="Arial",fontsize=10];
+ user [shape=plaintext,label="<<actor>>\nDesktop user"];
+ os [shape=plaintext,label="<<actor>>\nWindows"];
+ browser [shape=plaintext,label="<<actor>>\nDefault browser"];
+ subgraph cluster_qv {
+ label="Qazaq Voice"; fontname="Arial"; fontsize=15; color="#93AEC1";style="rounded";
+ node [shape=ellipse,style=filled,fillcolor="#F0F5F9"];
+ mic [label="Start / stop\nvoice capture"];
+ text [label="Enter text command"];
+ apps [label="Open browser,\nCalculator, Notepad"];
+ volume [label="Adjust volume"];
+ clock [label="Show time"];
+ search [label="Search web"];
+ feedback [label="View status /\nretry"];
+ }
+ user -> {mic text apps volume clock search feedback};
+ {apps volume clock} -> os;
+ search -> browser;
+}

@@ -1,0 +1,3 @@
+# Supervisor feedback record
+The 22 Oct 2026 consultation was reported by the student (docs/KVC-11_SUPERVISOR_FEEDBACK.md); formal approval remains unverified. Reported direction: Kazakh interaction and OS-level actions; response: seven allowlisted Windows actions, local ASR and fallback. No new PA2 feedback is asserted. Ask supervisor to review the SRS priorities and thresholds, local personal-data law applicability and recording consent/retention, model/baseline plan, estimated schedule, and current team responsibility allocation.
+When received, append date, exact comment, author, response/change, evidence path/commit, and confirmation status. Do not fabricate approval.
