@@ -1,0 +1,18 @@
+digraph Flow {
+ graph [rankdir=LR,bgcolor="white",pad=.13,nodesep=.24,ranksep=.3,fontname="Arial"];
+ node [shape=box,style="rounded,filled",color="#42677F",fillcolor="#F0F5F9",fontname="Arial",fontsize=13,margin=".09,.06"];
+ edge [color="#496A80",fontname="Arial",fontsize=10,arrowsize=.6];
+ start [shape=ellipse,label="Request"];
+ cap [label="Record / ASR"];
+ typed [label="Typed text"];
+ match [label="Match intent"];
+ gate [shape=diamond,label="Valid?",fillcolor="#E2F0DF"];
+ exec [label="Fixed handler"];
+ err [label="Reject / error",fillcolor="#F7E7E4"];
+ done [label="Release audio;\nshow status"];
+ start -> cap [label="voice"]; start -> typed [label="text"];
+ cap -> match [label="text"]; cap -> err [label="failure"];
+ typed -> match; match -> gate;
+ gate -> exec [label="yes"]; gate -> err [label="no"];
+ exec -> done; err -> done;
+}

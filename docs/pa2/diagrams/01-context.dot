@@ -1,0 +1,14 @@
+digraph Context {
+ graph [rankdir=LR, bgcolor="white", pad=.15, ranksep=.6, nodesep=.38, fontname="Arial"];
+ node [shape=box, style="rounded,filled", color="#42677F", fillcolor="#F0F5F9", fontname="Arial", fontsize=15, margin=".13,.08"];
+ edge [color="#496A80", fontname="Arial", fontsize=12, arrowsize=.65];
+ user [label="Kazakh-speaking\nWindows user"];
+ qv [label="Qazaq Voice\nlocal desktop system",fillcolor="#D6EBF5",penwidth=2.0];
+ os [label="Windows 11\napps, volume, clock"];
+ web [label="Default browser /\nsearch provider"];
+ user -> qv [label="speech / typed text"];
+ qv -> user [label="transcript / feedback"];
+ qv -> os [label="approved actions"];
+ os -> qv [label="results / errors"];
+ qv -> web [label="encoded search text"];
+}

@@ -1,0 +1,36 @@
+test_clipping (test_audio_processing.TestAudioProcessing.test_clipping) ... ok
+test_empty_audio (test_audio_processing.TestAudioProcessing.test_empty_audio) ... ok
+test_invalid_audio (test_audio_processing.TestAudioProcessing.test_invalid_audio) ... ok
+test_mono_conversion (test_audio_processing.TestAudioProcessing.test_mono_conversion) ... ok
+test_non_silent_audio (test_audio_processing.TestAudioProcessing.test_non_silent_audio) ... ok
+test_peak (test_audio_processing.TestAudioProcessing.test_peak) ... ok
+test_rms (test_audio_processing.TestAudioProcessing.test_rms) ... ok
+test_save_wav (test_audio_processing.TestAudioProcessing.test_save_wav) ... ok
+test_silence (test_audio_processing.TestAudioProcessing.test_silence) ... ok
+test_ambiguous_command (test_intent_recognizer.TestIntentRecognition.test_ambiguous_command) ... ok
+test_browser (test_intent_recognizer.TestIntentRecognition.test_browser) ... ok
+test_calculator (test_intent_recognizer.TestIntentRecognition.test_calculator) ... ok
+test_empty (test_intent_recognizer.TestIntentRecognition.test_empty) ... ok
+test_negative_command (test_intent_recognizer.TestIntentRecognition.test_negative_command) ... ok
+test_notepad (test_intent_recognizer.TestIntentRecognition.test_notepad) ... ok
+test_search (test_intent_recognizer.TestIntentRecognition.test_search) ... ok
+test_time (test_intent_recognizer.TestIntentRecognition.test_time) ... ok
+test_unknown (test_intent_recognizer.TestIntentRecognition.test_unknown) ... ok
+test_volume_down (test_intent_recognizer.TestIntentRecognition.test_volume_down) ... ok
+test_volume_up (test_intent_recognizer.TestIntentRecognition.test_volume_up) ... ok
+test_punctuation (test_intent_recognizer.TestTextNormalization.test_punctuation) ... ok
+test_uppercase (test_intent_recognizer.TestTextNormalization.test_uppercase) ... ok
+test_whitespace (test_intent_recognizer.TestTextNormalization.test_whitespace) ... ok
+test_asr_receives_resampled_audio (test_pa2_voice_poc.TestPA2NeuralASR.test_asr_receives_resampled_audio) ... ok
+test_invalid_audio (test_pa2_voice_poc.TestPA2NeuralASR.test_invalid_audio) ... ok
+test_invalid_sample_rate (test_pa2_voice_poc.TestPA2NeuralASR.test_invalid_sample_rate) ... ok
+test_resample_to_16khz (test_pa2_voice_poc.TestPA2NeuralASR.test_resample_to_16khz) ... ok
+test_silence_does_not_call_model (test_pa2_voice_poc.TestPA2NeuralASR.test_silence_does_not_call_model) ... ok
+test_calculator_approved_dry_run (test_pa2_voice_poc.TestPA2VoiceDemo.test_calculator_approved_dry_run) ... ok
+test_negated_calculator_rejected (test_pa2_voice_poc.TestPA2VoiceDemo.test_negated_calculator_rejected) ... ok
+test_unknown_rejected (test_pa2_voice_poc.TestPA2VoiceDemo.test_unknown_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 31 tests in 0.026s
+
+OK

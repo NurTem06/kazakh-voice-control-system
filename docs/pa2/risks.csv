@@ -1,0 +1,9 @@
+﻿ID,Description,Probability estimate,Impact 1-5,P x I,Worst case hours / KZT,Expected cash KZT,Proposed owner,Response
+R-01,Kazakh ASR errors → wrong intent,60%,5,3.0,12 h / 0,0,Nur,Benchmark early; reject uncertain input; compare Vosk.
+R-02,Model inference exceeds 3 s; memory pressure,50%,4,2.0,8 h / 0,0,Nur,Preload; profile; choose smaller model/device; separate GPU run.
+R-03,Validation bypass or wrong OS action,25%,5,1.25,10 h / 0,0,Nur,"Allowlist, typed fields, negative tests and executor spy."
+R-04,Mic or ASR fault freezes app,35%,4,1.4,8 h / 0,0,Nass,"Worker isolation, timeout, stale-result checks; text fallback."
+R-05,Voice data retained / exposed,20%,5,1.0,6 h / 0,0,Alan,"Consent, local storage; purge; traffic/file audit."
+R-06,Unavailable teammate or test participants,45%,4,1.8,12 h / 0,0,Nur,Reassign early; preserve musts; document contributions.
+R-07,Unexpected hardware/accessory cost,25%,3,0.75,"2 h / 20,000","5,000",Nur,Reuse laptop/mic; borrow second device; cap spend.
+R-08,Scope creep / deadline or evidence gap,35%,4,1.4,10 h / 0,0,Nur,Freeze backlog; weekly review; tag immutable submission.
