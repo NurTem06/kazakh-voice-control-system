@@ -1,0 +1,4 @@
+Snapshot date,Source,Scope,Queue,Development,Review,Test,Staging,Done,Total,Remaining
+2026-12-25,PA2 report (student-provided YouTrack evidence),Original 21 KVC cards,3,1,0,0,0,17,21,4
+2026-12-26,Student-provided YouTrack screenshots,Original 21 KVC cards,1,2,0,0,0,18,21,3
+2026-12-26,Student-provided YouTrack screenshots after creating four MTR cards,Expanded 25 KVC cards,2,4,0,0,0,19,25,6
