@@ -1,0 +1,2 @@
+# QtCore, QtGui and QtWidgets (full PySide6 add-ons are not needed).
+PySide6-Essentials==6.8.3

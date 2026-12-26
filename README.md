@@ -6,7 +6,7 @@
 **Program:** Software Engineering  
 **Group:** SE-2413  
 **Target Platform:** Windows 11  
-**Project Stage:** Capstone PA1 — research, design, backend foundation and UX prototype (ASR integration pending)
+**Project Stage:** Capstone MTR — integrated text/voice command service and desktop prototype; live voice validation pending
 
 ## Overview
 
@@ -100,6 +100,26 @@ The first checkpoint includes:
 - Supervisor consultation summary.
 
 **Current backend:** the supplied main-branch snapshot (`64a5d3d`) contains a text-command CLI, deterministic NLU, seven registered Windows handlers and parameter validation. It also contains separate microphone recording, preprocessing and debug WAV modules. The HTML prototype still simulates interaction; local neural ASR and real desktop GUI integration remain pending.
+
+## MTR live desktop prototype
+
+The MTR desktop client connects the microphone/Whisper and typed-command paths
+to the existing allowlisted Windows handlers. It is distinct from the earlier
+simulated HTML mockup. The PA2 dry run is preserved for comparison.
+
+```powershell
+python -m pip install -r backend/requirements-desktop.txt
+python -m unittest discover -s tests -v
+python -m backend.app.desktop
+```
+
+The desktop client executes real validated actions. Use the text field for
+silent testing and the Listen button for explicit five-second capture.
+
+- [MTR terminal integration](docs/mtr/README.md)
+- [Desktop prototype and verification](docs/mtr/desktop.md)
+- [AI use log](docs/mtr/ai-log.md)
+
 
 ## Backend setup and component tests (Windows PowerShell)
 

@@ -1,6 +1,5 @@
 
 import numpy as np
-import sounddevice as sd
 
 
 SAMPLE_RATE = 16000
@@ -17,6 +16,10 @@ def record_audio(
         raise ValueError(
             "Recording duration must be between 0 and 30 seconds."
         )
+
+    # Import the device backend only when actual capture is requested.
+    # This keeps typed input and mocked audio tests usable without PortAudio.
+    import sounddevice as sd
 
     sample_rate = SAMPLE_RATE
 

@@ -6,7 +6,6 @@ import webbrowser
 from pathlib import Path
 from datetime import datetime
 from urllib.parse import urlencode
-from pycaw.pycaw import AudioUtilities
 
 
 def open_calculator():
@@ -32,9 +31,14 @@ def open_browser():
     return "Браузерді ашу сұралды."
 
 
+def _get_endpoint_volume():
+    # Windows-only dependency; resolve it only for a volume command.
+    from pycaw.pycaw import AudioUtilities
+    return AudioUtilities.GetSpeakers().EndpointVolume
+
+
 def change_volume(step):
-    device = AudioUtilities.GetSpeakers()
-    volume = device.EndpointVolume
+    volume = _get_endpoint_volume()
 
     current = volume.GetMasterVolumeLevelScalar()
     new_volume = max(0.0, min(1.0, current + step))

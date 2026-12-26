@@ -1,0 +1,8 @@
+Test,Requirement,Input,Expected intent,Observed result,UI processing seconds,Evidence screenshot,Scope
+MTR-T01,FR-04,Калькуляторды аш,open_calculator,Calculator window visible,0.014,image(20261226-094458).webp,Typed GUI on one Windows machine
+MTR-T02,FR-05,Блокнотты аш,open_notepad,Notepad window visible,0.117,image(20261226-094527).webp,Typed GUI on one Windows machine
+MTR-T03,FR-03,Браузерді аш,open_browser,Google home page visible in browser,0.181,image(20261226-094703).webp,Typed GUI on one Windows machine
+MTR-T04,FR-08,Уақытты көрсет,show_time,Time displayed in app (14:47:07),0.000,image(20261226-094715).webp,Typed GUI; display rounded to milliseconds
+MTR-T05,FR-06,Дыбысты көтер,volume_up,App reports 10% and Windows volume slider visible,0.337,image(20261226-094738).webp,Typed GUI on one Windows machine
+MTR-T06,FR-07,Дыбысты азайт,volume_down,App reports 0% and Windows volume slider visible,0.044,image(20261226-094753).webp,Typed GUI on one Windows machine
+MTR-T07,FR-09,Google-дан Астана ізде,web_search,App reports Astana query and Google search results visible,0.039,image(20261226-095016).webp; image(20261226-095020).webp,Typed GUI on one Windows machine

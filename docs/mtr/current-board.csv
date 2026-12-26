@@ -1,0 +1,22 @@
+ID,Title,Observed state (2026-12-26),Evidence / next action
+KVC-1,Prepare Project Proposal and Scope,Done,Prior report and board
+KVC-2,Collect Evidence of Project Relevance,Done,Prior report and board
+KVC-3,Conduct Literature Review,Done,Prior report and board
+KVC-4,Compare Existing Voice Control Systems,Done,Prior report and board
+KVC-5,Compare Technologies and AI Models,Done,Prior report and board
+KVC-6,Define Functional and Non-Functional Requirements,Done,Prior report and board
+KVC-7,Design System Architecture and UML Diagrams,Done,Prior report and board
+KVC-8,Develop UX Prototype,Done,Prior HTML simulation and board
+KVC-9,Prepare Verification and Evaluation Plan,Done,Prior report and board
+KVC-10,Set Up Project Management and Risk Analysis,Done,Prior report and board
+KVC-11,Collect Supervisor Feedback,Done,Board; prior consultation not new approval
+KVC-12,PA2 – Refine SRS and Acceptance Criteria,Done,PA2 package and board
+KVC-13,PA2 – Prepare Architecture Diagrams and ADRs,Done,PA2 package and board
+KVC-14,PA2 – Implement Neural ASR Prototype,Done,PA2 package and board
+KVC-15,PA2 – Integrate Voice Command Dry-Run Pipeline,Done,PA2 package and board
+KVC-16,PA2 – Implement and Run Automated Tests,Done,PA2 31 tests and board
+KVC-17,PA2 – Prepare Backlog Evaluation Plan and Risk Register,Done,PA2 package and board
+KVC-18,Improve Kazakh Speech Recognition Accuracy,Development,Voice verification benchmark pending
+KVC-19,Implement and Test Windows Command Execution,Development,All seven typed actions have screenshot evidence; spoken execution pending
+KVC-20,Implement Desktop GUI with PySide6,Done,Real desktop client and student evidence
+KVC-21,Conduct Full System Evaluation,Queue,Held-out ASR two-device security/usability evaluation pending
