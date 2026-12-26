@@ -1,4 +1,4 @@
-ID,Title,Observed state (2026-12-26),Evidence / next action
+ID,Title,Observed state (2026-12-26; after four MTR cards added),Evidence / next action
 KVC-1,Prepare Project Proposal and Scope,Done,Prior report and board
 KVC-2,Collect Evidence of Project Relevance,Done,Prior report and board
 KVC-3,Conduct Literature Review,Done,Prior report and board
@@ -20,3 +20,7 @@ KVC-18,Improve Kazakh Speech Recognition Accuracy,Development,Voice verification
 KVC-19,Implement and Test Windows Command Execution,Development,All seven typed actions have screenshot evidence; spoken execution pending
 KVC-20,Implement Desktop GUI with PySide6,Done,Real desktop client and student evidence
 KVC-21,Conduct Full System Evaluation,Queue,Held-out ASR two-device security/usability evaluation pending
+KVC-22,MTR – Extend and Run Automated Regression Tests,Done,Student Windows log 60/60 passed in 3.148 s; commit d314a9b
+KVC-23,MTR – Verify Live Voice-Control Prototype,Development,Speech-to-action test pending; typed actions verified
+KVC-24,MTR – Prepare Progress Report Metrics and Risk Register,Development,Progress report draft and updated evidence; final speech verification pending
+KVC-25,MTR – Finalize Repository and Publish Git Tag,Queue,Feature branch d314a9b pushed; merge and mtr release pending

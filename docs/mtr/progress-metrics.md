@@ -46,3 +46,29 @@ the PA2 forecast used existing equipment and unpaid student time.
 The 20,000 KZT worst-case contingency and 5,000 KZT expected risk exposure
 are neither actual spending nor earned value. Record actual hours and costs
 before completing the report.
+
+## Confirmed follow-up (26 December)
+The student created four extra MTR cards (KVC-22–25). The latest board shows
+19 Done, 4 Development, 2 Queue, total 25. Original scope still has 18 Done of
+21 and 3 open; added MTR scope has 1 Done (KVC-22), 2 Development and 1 Queue.
+Total card completion is now 19/25 = 76.0%; the decrease from 85.7% at the
+21-card snapshot reflects scope expansion, not reverted completed work.
+Overall observed throughput since PA2 = 19 − 17 = 2 cards (one original
+and one newly added); no story point or complete sprint history exists.
+The chart separately shows original-scope open cards and expanded-scope open
+cards with a third observed snapshot. The two December 26 snapshots are
+within the same day and are not equal time intervals.
+
+Student-estimated actual post-PA2 effort = 5–6 hours, midpoint 5.5 h;
+no contemporaneous timesheet supplied. Using the provisional incremental
+milestone EV = 15 budgeted hours, effort-based CV = EV − AC = +9 to +10 h
+(midpoint +9.5 h). This is an effort proxy, not monetary earned-value CV.
+The student reports 0 KZT incremental project-specific spend. With a working
+zero-incremental-cash baseline (existing laptop, free tools; contingency excluded),
+cash variance = 0 − 0 = 0 KZT. The 20,000 KZT contingency and 5,000 KZT
+expected exposure remain risk estimates, not spent funds.
+
+The student ran all 60 tests on Windows in 3.148 seconds (OK) and committed
+23 changed files (d314a9b; 1410 insertions and 5 deletions). The branch
+feature/mtr-prototype was pushed and tracks origin. No MTR tag, merge or
+successful live spoken action is claimed at this snapshot.

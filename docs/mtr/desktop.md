@@ -89,3 +89,12 @@ one execution and recovery. Re-run on the student's Windows machine.
 One new mocked regression test checks that ordinary commands never initialize COM,
 volume commands initialize it on entry, and cleanup still occurs on failure.
 The revised 60-test suite passed in the Linux preparation environment.
+
+### Student Windows evidence (26 December)
+The student confirmed the revised full suite passed: 60 tests in 3.148 s (OK).
+The retained log is docs/mtr/unit-test-results-windows.txt. Screenshots show
+all seven typed action outputs on one Windows 11 workstation, including
+Calculator, Notepad, browser, time, volume increase/decrease and Astana search.
+Reported typed UI processing values are in manual-text-results.csv.
+A five-second recording completed, but no successful spoken intent/action
+outcome has yet been supplied. The held-out evaluation remains pending.

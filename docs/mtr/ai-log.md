@@ -57,3 +57,15 @@
   protocol. Speech test results, actual hours/cost, and new card creation are
   not inferred. The screenshots confirm typed action results on one Windows
   setup, not ASR recognition accuracy or two-device acceptance.
+
+## Student evidence and report draft (26 December)
+- The student supplied terminal output confirming 60/60 tests passed on Windows
+  in 3.148 s and commit d314a9b (23 files), pushed feature/mtr-prototype to
+  GitHub. Supplied new YouTrack screenshots showing 25 cards, 19 Done,
+  4 Development and 2 Queue. Reported 5–6 h estimated post-PA2 effort
+  and 0 KZT incremental spending.
+- ChatGPT updated the management snapshots and risk register, calculated
+  estimated effort/cash variance separately, and assembled the progress report
+  with actual screenshots, measured typed-mode timing and the pending voice
+  verification/release gates. No confirmed teammate authorship or completed
+  MTR release is inferred.
